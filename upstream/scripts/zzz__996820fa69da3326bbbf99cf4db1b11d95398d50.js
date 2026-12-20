@@ -71,7 +71,7 @@ timeDotGov.clockController.dsClock.doRequest = function () {
   ///////////////////////////////////////////////////////////////////////////////////
   xmlHttp.open(
     "GET",
-    "/zzz__00ab386e799b6488ec221689f5782050f2f4bbb7.cgi?disablecache=" +
+    "/zzz__fa85accd1701b1ac0add4769018c1496858d3eda.cgi?disablecache=" +
       d.getTime(),
     false,
   );
